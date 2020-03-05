@@ -50,4 +50,47 @@ console.log('Hello world!');
 ```bash
 node index.js
 ```
+Another thing I learned about is modules. You can require different Javascript files to make your application more organized. This brings us to npm. Npm is a site with alot of Javascript files that have a certain function.
+
+**Index.js**
+```js
+var sum = require('./sum.js');
+```
+
+## Installing express and camelcase
+First, you install npm. Then you will need to initialize it. You will get a series of questions to create a package.json file. It also creates a package-lock.json file. This file contains information about what npm packages you installed when creating the application. It will tell you what version it was and show you the sub packages. After we initialized npm we can install some packages. For examples, let's install express and camelcase.
+```bash
+npm install
+npm init
+
+npm install express
+npm install camelcase
+```
+If we look into our package.json, we see some things about our repository. It tells you what is installed, where to begin (server.js), what license you're using and some links to important stuff like bugs and repository.
+```json
+{
+  "name": "dating-feature",
+  "version": "1.0.0",
+  "description": "School project for Tech",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.17.1"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/partychickenking/dating-feature.git"
+  },
+  "author": "partychickenking@gmail.com",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/partychickenking/dating-feature/issues"
+  },
+  "homepage": "https://github.com/partychickenking/dating-feature#readme"
+}
+```
 # Week 2
