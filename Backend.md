@@ -35,4 +35,19 @@ The engine has two parsers: the pre-parser, and the parser. Some code isn't need
 ![visualizedjs2](https://user-images.githubusercontent.com/55750126/75681578-28f0b400-5c94-11ea-9739-e6bddbd2f441.gif)
 The parser sends code in AST form to the interpreter. The interpreter sends byte code to the machine and deletes the AST.
 ![visualizedjs3](https://user-images.githubusercontent.com/55750126/75681580-28f0b400-5c94-11ea-9519-ffe52bd25a7b.gif)
+## Node principles
+The first lesson was an introduction to node.js, our new workspace. The difference between node.js and html/javascript, is that you're working in a terminal. This means you don't have to link your Javascript to html.
+
+**You don't have to do this**
+```html
+<script src="index.js"></script>
+```
+```js
+console.log('Hello world!');
+```
+
+**Instead, you can type this in your terminal**
+```bash
+node index.js
+```
 # Week 2
