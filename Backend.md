@@ -74,6 +74,7 @@ If we look into our package.json, we see some things about our repository. It te
   "description": "School project for Tech",
   "main": "server.js",
   "dependencies": {
+    "camelcase": "^5.3.1",
     "express": "^4.17.1"
   },
   "devDependencies": {},
@@ -91,6 +92,31 @@ If we look into our package.json, we see some things about our repository. It te
     "url": "https://github.com/partychickenking/dating-feature/issues"
   },
   "homepage": "https://github.com/partychickenking/dating-feature#readme"
+}
+```
+To use camelcase (or any npm installed dependecies for that matter), you'll need to require the package and give it a variable. This code for example will say: meervoudigePersoonlijkheidsStoornis.
+```js
+var cc = require('camel-case')
+
+
+console.log(cc('meervoudige-persoonlijkheids-stoornis'))
+```
+
+In order to use Express, you'll also need to require it first. After that, we can use .get('/', onhome). onhome calls for the function and will send 'Hello Client' to all the h1 using the method: res.send. '/' is the path the user enters the site. To create more paths we can use the method app.get(/about, onabout).
+```js
+const express = require('express')
+
+express()
+  .get('/', onhome)
+  .get('/about', onabout)
+  .listen(2000)
+
+function onhome(req, res) {
+  res.send('<h1>Hello Client</h1>\n')
+}
+
+function onabout(req, res) {
+  res.send('<h1>Hello this is the about</h1>\n')
 }
 ```
 # Week 2
