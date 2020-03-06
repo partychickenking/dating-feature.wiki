@@ -104,7 +104,15 @@ For the registration page I only want the images to show, instead of an image wi
   <img src="http://placehold.it/40x60/b0f/fff&text=B">
 </label>
 ```
-
+## Git
+To link a file to your github repository, you first need to install Git. After you've succesfully installed Git, you need to initialize the file you're using. You can than add the files to some kind of qeue. It's a good idea to include a commit message. This allows you to see the history in github and documents the changes you've made. After this you can push the file to github.
+```bash
+git init
+git add .
+git commit -m "This field contains a string about changes you've made"
+git status *optional
+git push
+```
 # Week 2
 ## Feedback
 ![Screenflow](https://user-images.githubusercontent.com/55750126/75559702-331c7380-5a44-11ea-9f9b-9ac3c4eadafa.jpg)
