@@ -97,7 +97,7 @@ Given a string, createTextNode gives us a text node that we can insert into the 
 </script>
 ```
 
-# Week 1
+# Week 2
 ## Best practises
 **html**
 * It is important to have an alt attribute for validation and accessibility reasons. The alt attribute provides context to screen readers.
