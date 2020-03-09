@@ -120,3 +120,27 @@ function onabout(req, res) {
 }
 ```
 # Week 2
+## Templating
+This week we learned about dynamic templating. For this, I use ejs to template. You can also use pug or handlebars. We first need to install ejs. 
+```bash
+npm install ejs
+```
+After that, we need to create a new file called "view" (You can call this whatever you want but view is most commonly used). We need to tell express to load in view and use it. In the map view you can put index.ejs.
+```js
+app.set('views', 'view')
+app.set('view engine', 'ejs')
+
+const movies = {
+    title: 'Titanic',
+    regisseur: 'James Cameron',
+    nominaties: '71'
+}
+
+app.get('/dynamic', (req, res) => {
+    res.render('index',{data : movies})
+})
+```
+Unlike html, in ejs you can use <%=> to write javascript inside it and give dynamic output.
+```ejs
+<h1>Dit is wat je hebt opgezocht: <%= data.title %></h1>
+```
