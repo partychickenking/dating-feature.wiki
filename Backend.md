@@ -125,7 +125,7 @@ This week we learned about dynamic templating. For this, I use ejs to template. 
 ```bash
 npm install ejs
 ```
-After that, we need to create a new file called "view" (You can call this whatever you want but view is most commonly used). We need to tell express to load in view and use it. In the map view you can put index.ejs.
+After that, we need to create a new file called "view" (You can call this whatever you want but view is most commonly used). We need express to configure ejs to use it. Than we need to configure express to load templates from view. In the map view you can put index.ejs.
 ```js
 app.set('views', 'view')
 app.set('view engine', 'ejs')
@@ -144,3 +144,5 @@ Unlike html, in ejs you can use <%=> to write javascript inside it and give dyna
 ```ejs
 <h1>Dit is wat je hebt opgezocht: <%= data.title %></h1>
 ```
+# Week 3
+## Input
