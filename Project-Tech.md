@@ -20,7 +20,7 @@
 * De gebruiker is eenzaam
 * De gebruiker is op zoek naar nieuwe sociale contacten
 * De gebruiker wilt een leuk (gratis) uitje
-* de gebruiker is nieuwsgierig naar het landschjap van online daten
+* de gebruiker is nieuwsgierig naar het landschap van online daten
 
 
 > Van de iets meer dan 1000 mensen die ik heb bevraagd over Tinder, bleek maar 55 procent daadwerkelijk af te spreken met matches. 45 procent had dus nog nooit een date gehad via de app. ~Elisabeth Timmermans
@@ -195,3 +195,30 @@ My static website is good, but can improve on responsiveness on Ipads. I also di
 - Je div's kunnen vaak sections zijn
 - Tablet size is nog een beetje gek dus ik zou nog even naar die mediaquery kijken
 - Ik zou nooit een .container gebruiken want dat is niets-zeggend (Want als iemand anders je code moet overnemen is dat confusing)
+# Week 4
+## Requirement list
+**When I'm looking for someone to date, I want to create a profile, so people will know who I am and what my interests are.**
+
+For the requirement list, I will make use of the MoSCoW-method (Must have, Should have, Could have, and Won't have).
+The app...
+* Must have a way to register and create a account.
+* Should have a way to login and remember who you are if you've recently logged in.
+* Could have an option to select things you like and don't like.
+* Won't have a way to filter other users.
+# Week 5
+## Github flow
+*Creating branches*
+
+When you create a branch in your project, you're creating an environment where you can do whatever you want. And it won't affect the master branch! This is handy because you can create branches to fix things or add things wihtout having to worry about breaking the master. It's a good practise to give your branches logic names like adding-likes or fixing-remember-password.
+
+*Adding commits*
+
+When you've created a branch it's time to add your code. Everytime you add, delete or edit a file you are making a commit, which means you should add a message. In this message you explain the changes you've made. This way you can go back in commit history to see where something was added and when something went wrong. It's also handy for other programmers to see what you've done and why.
+
+*Opening pull requests*
+
+When you're opening up a pull request, people can look at your code to understand the general idea or help you with any errors. You can also ask for feedback.
+
+*Merge*
+
+Now that you've writen perfect code that has been checked it's time to add it to the masterbranch. 
