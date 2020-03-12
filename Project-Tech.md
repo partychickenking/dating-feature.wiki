@@ -207,18 +207,33 @@ The app...
 * Won't have a way to filter other users.
 # Week 5
 ## Github flow
-*Creating branches*
+**Creating branches**
 
 When you create a branch in your project, you're creating an environment where you can do whatever you want. And it won't affect the master branch! This is handy because you can create branches to fix things or add things wihtout having to worry about breaking the master. It's a good practise to give your branches logic names like adding-likes or fixing-remember-password.
 
-*Adding commits*
+**Adding commits**
 
 When you've created a branch it's time to add your code. Everytime you add, delete or edit a file you are making a commit, which means you should add a message. In this message you explain the changes you've made. This way you can go back in commit history to see where something was added and when something went wrong. It's also handy for other programmers to see what you've done and why.
-
-*Opening pull requests*
+**Opening pull request**
 
 When you're opening up a pull request, people can look at your code to understand the general idea or help you with any errors. You can also ask for feedback.
 
-*Merge*
+**Merge**
 
-Now that you've writen perfect code that has been checked it's time to add it to the masterbranch. 
+Now that you've writen perfect code that has been checked it's time to add it to the masterbranch.
+## How to Write a Git Commit Message
+**Seven rules**
+1. Separate subject from body with a blank line
+2. Limit the subject line to 50 characters
+3. Capitalize the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how
+
+It is a good idea to type the most important changes in one sentence above and put details beneath it.
+Don't write too much text, rather make more commits to your project
+Make the first letter of the message capitalized
+Don't end the message with a dot. You only have 50 characters!
+Write the message as if you're giving command. Only the neccesary
+
