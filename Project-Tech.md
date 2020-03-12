@@ -180,3 +180,18 @@ My wiki shows quite a lot already, but I think I can improve on research aspects
 **Static website**
 
 My static website is good, but can improve on responsiveness on Ipads. I also didn't add Javascript yet. I really should write something in the readme file, but I dont really know the difference between the wiki and the readmefile.
+
+## Feedback from fellow students
+**Tops**
+
+- Leuke tone of voice
+- Je website versie is echt profi
+- Nice dat je al comments hebt toegevoegd bij css
+
+**Tips**
+
+- Wiki kan beter geordent worden
+- Styling is een beetje saai
+- Je div's kunnen vaak sections zijn
+- Tablet size is nog een beetje gek dus ik zou nog even naar die mediaquery kijken
+- Ik zou nooit een .container gebruiken want dat is niets-zeggend (Want als iemand anders je code moet overnemen is dat confusing)
