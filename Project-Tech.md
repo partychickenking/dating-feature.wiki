@@ -166,13 +166,17 @@ module.exports = {
 # Week 3
 ## Preparations for feedback session
 **Planning**
+
 Currently im focusing on frontend development, trying to get the static website completed. I'm still missing my javascript, but the html and css are complete and symantic correct. I'm spending quite some time on school, because I really like how Github works. I also think that these courses are extra important since i'm going on a short internship.
 
 **Job story**
+
 My jobstory is good. I chose this one because i'm very interested in the proces of registering. I want to know how it works. My job story suits all the requirements of the courses.
  
 **Research & design**
+
 My wiki shows quite a lot already, but I think I can improve on research aspects. It takes me a lot of time to learn and create. That's why I find it hard to documentate everything, because that takes even more time.
 
 **Static website**
+
 My static website is good, but can improve on responsiveness on Ipads. I also didn't add Javascript yet. I really should write something in the readme file, but I dont really know the difference between the wiki and the readmefile.
