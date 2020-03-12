@@ -237,3 +237,7 @@ Make the first letter of the message capitalized
 Don't end the message with a dot. You only have 50 characters!
 Write the message as if you're giving command. Only the neccesary
 
+## Be social guide
+You can follow your friends on Github to check on their project and see what they are up to. This is a great way to learn new things from people. If you click on the watch button on the page you will get a notification when the repository gets updated.
+You can also add a project of your friend to your star-list. This way you can easily acces this project. 
+
