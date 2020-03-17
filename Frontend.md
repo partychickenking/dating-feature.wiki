@@ -123,3 +123,4 @@ When I add Javascript, a progress bar appears. I do this so the user knows how f
 # Week 5
 # Week 6
 Execution context, hoisting, scopes, closures, recursion
+https://css-tricks.com/javascript-scope-closures/ CLOSURES
