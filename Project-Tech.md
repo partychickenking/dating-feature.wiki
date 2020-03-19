@@ -237,6 +237,31 @@ const answer = factorial(3);
 For example, we pick this code from the video. Good to know beforehand: a factorial number 3 means 3*2*1=6. To demonstrate this we got the code above. The 3 will go through the function and come out as 2, because 2 == 1 comes out as false. Now it will go through again as 2 and again comes out as false, so it becomes one. The one makes true for the first time so it will return one. The fact that the function is used multiple times but does have a stop in the end is called recursion. 
 
 # Week 4
+## Higher-order functions
+A higher-order function is a function that either accepts a function as an argument or returns a function. The easiest example of a function that accepts a function as an argument is
+```js
+document.addEventListener("click", start);
+
+var function start() {
+  alert("Thanks for clicking");
+}
+```
+However, a function that returns a function looks like this
+```js
+function createMultiplier(multiplier) {
+    return function(x) {
+        return x * multiplier
+    }
+}
+
+let doubleMe = createMultiplier(2)
+let tripleMe = createMultiplier(3)
+let quadrupleMe = createMultiplier(4)
+
+console.log(doubleMe(10))
+```
+This is very usefull if you've got a function that is used multiple times but slightly different. This way you don't have to write the function all over again.
+
 ## Requirement list
 **When I'm looking for someone to date, I want to create a profile, so people will know who I am and what my interests are.**
 
