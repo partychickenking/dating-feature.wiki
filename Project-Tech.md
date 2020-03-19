@@ -172,6 +172,24 @@ module.exports = {
 };
 ```
 # Week 3
+## Hoisting
+Hoisting is a concept in Javascript that talks about Javascript helping you out a bit. For example, You can type
+```js
+start();
+
+function start() {
+  console.log('I still work ;D');
+}
+```
+This code isn't quite right, since you're calling a function that doesn't exist yet. Javascript will automatically make it
+```js
+function start() {
+  console.log('I still work ;D');
+}
+
+start();
+```
+
 ## Preparations for feedback session
 **Planning**
 
@@ -203,6 +221,21 @@ My static website is good, but can improve on responsiveness on Ipads. I also di
 - Je div's kunnen vaak sections zijn
 - Tablet size is nog een beetje gek dus ik zou nog even naar die mediaquery kijken
 - Ik zou nooit een .container gebruiken want dat is niets-zeggend (Want als iemand anders je code moet overnemen is dat confusing)
+
+## Recursion
+In Javascript, there is a thing called recursion. They occur in (for example) recursive functions, which means they sort of loop over each other. I've watched [this video](https://www.youtube.com/watch?v=vLhHyGTkjCs) about recusion and it's quite clear now.
+```js
+const factorial = (n) => {
+    if (n == 1) {
+      return 1;
+    } else {
+        return n * factorial(n-1);
+    }
+}
+const answer = factorial(3);
+```
+For example, we pick this code from the video. Good to know beforehand: a factorial number 3 means 3*2*1=6. To demonstrate this we got the code above. The 3 will go through the function and come out as 2, because 2 == 1 comes out as false. Now it will go through again as 2 and again comes out as false, so it becomes one. The one makes true for the first time so it will return one. The fact that the function is used multiple times but does have a stop in the end is called recursion. 
+
 # Week 4
 ## Requirement list
 **When I'm looking for someone to date, I want to create a profile, so people will know who I am and what my interests are.**
@@ -213,6 +246,31 @@ The app...
 * Should have a way to login and remember who you are if you've recently logged in.
 * Could have an option to select things you like and don't like.
 * Won't have a way to filter other users.
+
+## Execution context
+Execution context is a concept in javascript that's about the enviroment space you're working in. When you're working in javascript, you can say it runs a command like
+```js
+let window = new window();
+
+console.log(window); //these commands both give the same output
+console.log(this);
+```
+We call this the global scope. The global scope can be divided in 3 'call stacks'. The This binding, variable environment and lexical environment. The lexical enviroment consists of 3 enviroments.
+
+1. {this here}Block scope
+2. Global scope <script>this here</script>
+3. Function scope: function test() {this here}
+
+Variable environment is a place where you create your variable. However the This keyword keyword can be refering to different execution contexts in different scopes. It's not always refering to the scope it is in.
+
+The global scope is the first layer in javascript. The next layer is called the function scope.The function scope also has 3 call stacks which are the same exept for the this keyword. If the function looks like this code this equals the scope the function is in, so window/global scope.
+```js
+<script>
+      function Fa() {this.x = 1}
+      Fa();
+      window.x; //1
+</script>
+```
 # Week 5
 ## Github flow
 **Creating branches**
