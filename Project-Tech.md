@@ -307,3 +307,18 @@ Write the message as if you're giving command. Only the neccesary
 You can follow your friends on Github to check on their project and see what they are up to. This is a great way to learn new things from people. If you click on the watch button on the page you will get a notification when the repository gets updated.
 You can also add a project of your friend to your star-list. This way you can easily acces this project. 
 
+## Closures
+Closure is a concept in Javascript that talks about what works where. For example, everything written in the global scope or window can be used everywhere. However, things that are written in a function scope can not be used everywhere. Look for example at this code:
+```js
+const globalScope = 'This works everywhere!';
+
+var start = function() {
+  const functionScope = 'Dit werkt niet in de globalscope, wel in de function scope';
+  console.log(globalScope);
+}
+
+console.log(functionScope);
+start();
+
+// this outputs: 'This works everywhere!' and undefined
+```
