@@ -9,6 +9,14 @@
 * Een test sturen waarbij je kunt kijken hoe goed je bij elkaar past
 * Dubbeldate met iemand die een huisdier heeft
 
+## The case
+
+In the first lesson Janno explained we needed to create a dating feature, which is going to be implemented in a dating-app. There are a few rules to this:
+* Keep your wiki up-to-date
+* The application must be designed mobile first
+* The application is responsive
+* The application is multi user (users should have different rights)
+
 ## Benchmark
 
 **Wat wil de gebruiker doen?**
