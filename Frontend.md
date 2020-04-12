@@ -368,3 +368,20 @@ The global scope is the first layer in javascript. The next layer is called the 
       window.x; //1
 </script>
 ```
+
+## Using CSS custom properties
+To make my application more customizable I decided to use custom properties. This is how it works. First, you want to declare your variables.
+```css
+:root {
+  --text-color: yellow;
+}
+```
+After this you can call for this variable by typing the code below. You can also add a fallback color.
+```css
+h1.title {
+    color: var(--text-color, orange);
+}
+```
+Note that this doesn't work on Internet Explorer, so a fallback is a good idea.
+
+[Bron](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
