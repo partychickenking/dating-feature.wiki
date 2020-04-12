@@ -385,3 +385,12 @@ h1.title {
 Note that this doesn't work on Internet Explorer, so a fallback is a good idea.
 
 [Bron](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+
+## Add a tab icon
+Since im already learning a lot of new things, I was also wondering how to implement a tab icon. Suprisingly this is the most easiest thing I've ever done in code. In the code below you can see I'm using the link element and I'm adding a href to the path of the image.
+```html
+<head>
+    <link rel="shortcut icon" type="image/png" href="images/heart.svg">
+    <title>Cherish</title>
+</head>
+```
