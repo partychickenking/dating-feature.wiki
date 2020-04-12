@@ -209,6 +209,7 @@ fetch("example/data.txt").then(response => {
 
 ## Animation register/login page
 ![input](https://user-images.githubusercontent.com/55750126/74418320-7ec9fd00-4e48-11ea-8cc7-1f132da38b87.gif)
+
 For the register/login page I wanted to create a animation I have seen before and found very useful (UX-wise). I wanted to merch the placeholder and label by using an animation when the user clicks an input. I tried it myself at first but I used [this video](https://www.youtube.com/watch?v=IxRJ8vplzAo&t=902s) after a couple fails.
 ```css
 /*After cannot be used on the input, because you cannot add content to an input*/
