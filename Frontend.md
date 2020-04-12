@@ -45,7 +45,7 @@ Machines connected to the Internet get an _IP address_, which is a number that c
 _Stukjes tekst van de website eloquentjavascript.net_
 [eloquentjavascript.net](https://eloquentjavascript.net/13_browser.html)
 
-
+[Bron](https://eloquentjavascript.net/13_browser.html)
 
 ## eloquent Javascript Chapter 14
 We call a data structure a tree when it has a branching structure, has no cycles (a node may not contain itself, directly or indirectly), and has a single, well-defined root. In the case of the DOM, document.documentElement serves as the root.
@@ -96,6 +96,8 @@ Given a string, createTextNode gives us a text node that we can insert into the 
   requestAnimationFrame(animate);
 </script>
 ```
+
+[Bron](https://eloquentjavascript.net/14_dom.html)
 
 # Week 2
 ## Best practises
@@ -170,14 +172,194 @@ Scrolling can be detected with the "scroll" event, and focus changes can be dete
 </script>
 ```
 [Bron](https://eloquentjavascript.net/15_event.html)
+
 ## eloquent Javascript Chapter 18
+If you type eloquentjavascript.net/18_http.html into your browser’s address bar, the browser first look up the address of the server and tries to open a TCP connection to it. If the server exists and accepts the connection, the browser might send something like this:
+
+```cmd
+GET /18_http.html HTTP/1.1
+Host: eloquentjavascript.net
+User-Agent: Your browser's name
+```
+The server will probably respond with something like
+```cmd
+HTTP/1.1 200 OK
+Content-Length: 65585
+Content-Type: text/html
+Last-Modified: Mon, 08 Jan 2018 10:29:45 GMT
+
+<!doctype html>
+... the rest of the document
+```
+The interface through which browser JavaScript can make HTTP requests is called fetch. Since it is relatively new, it conveniently uses promises (which is rare for browser interfaces).
+```js
+fetch("example/data.txt").then(response => {
+  console.log(response.status);
+  // → 200
+  console.log(response.headers.get("Content-Type"));
+  // → text/plain
+});
+```
+
 [Bron](https://eloquentjavascript.net/18_http.html)
+
+## Animation register/login page
+![input](https://user-images.githubusercontent.com/55750126/74418320-7ec9fd00-4e48-11ea-8cc7-1f132da38b87.gif)
+For the register/login page I wanted to create a animation I have seen before and found very useful (UX-wise). I wanted to merch the placeholder and label by using an animation when the user clicks an input. I tried it myself at first but I used [this video](https://www.youtube.com/watch?v=IxRJ8vplzAo&t=902s) after a couple fails.
+```css
+/*After cannot be used on the input, because you cannot add content to an input*/
+.invoer-veld .labelAnimation::after{
+    content: "";
+    position: absolute;
+    left: 0px;
+    bottom: -1px;
+    height: 100%;
+    width: 100%;
+    border-bottom: 3px solid blueviolet;
+    width: 0%;
+    transition: all 0.3s ease;
+}
+
+.invoer-veld input:focus + .labelAnimation::after, .invoer-veld input:valid + .labelAnimation::after{
+    width: 100%;
+}
+```
+This is a code snippet for the animation. In the video they use translateX to animate the bottom line. I changed this to width, because this made more sense to me, but also because i watched [this video](https://www.youtube.com/watch?v=N5EW4HnF6FU) about animations.
+
 # Week 4
+
 Prototypes in JavaScript
-Hoisting
-Higher Order Functions
-Closures
+## Hoisting
+Hoisting is a concept in Javascript that talks about Javascript helping you out a bit. For example, You can type
+```js
+start();
+
+function start() {
+  console.log('I still work ;D');
+}
+```
+This code isn't quite right, since you're calling a function that doesn't exist yet. Javascript will automatically make it
+```js
+function start() {
+  console.log('I still work ;D');
+}
+
+start();
+```
+
+## Higher-order functions
+A higher-order function is a function that either accepts a function as an argument or returns a function. The easiest example of a function that accepts a function as an argument is
+```js
+document.addEventListener("click", start);
+
+var function start() {
+  alert("Thanks for clicking");
+}
+```
+However, a function that returns a function looks like this
+```js
+function createMultiplier(multiplier) {
+    return function(x) {
+        return x * multiplier
+    }
+}
+
+let doubleMe = createMultiplier(2)
+let tripleMe = createMultiplier(3)
+let quadrupleMe = createMultiplier(4)
+
+console.log(doubleMe(10))
+```
+This is very usefull if you've got a function that is used multiple times but slightly different. This way you don't have to write the function all over again.
+
+## Closures
+Closure is a concept in Javascript that talks about what works where. For example, everything written in the global scope or window can be used everywhere. However, things that are written in a function scope can not be used everywhere. Look for example at this code:
+```js
+const globalScope = 'This works everywhere!';
+
+var start = function() {
+  const functionScope = 'Dit werkt niet in de globalscope, wel in de function scope';
+  console.log(globalScope);
+}
+
+console.log(functionScope);
+start();
+
+// this outputs: 'This works everywhere!' and undefined
+```
+
+
 # Week 5
 
-# Week 6
+## Radio buttons
+For the registration page I only want the images to show, instead of an image with a radio button. To do this, i used [this source](https://stackoverflow.com/questions/17541614/use-images-instead-of-radio-buttons) from stackoverflow. I use this method for accesibility, since using display: none; on radio buttons causes a lot of trouble for screenreaders.
+```css
+/* HIDE RADIO */
+[type=radio] { 
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
 
+/* IMAGE STYLES */
+[type=radio] + img {
+  cursor: pointer;
+}
+
+/* CHECKED STYLES */
+[type=radio]:checked + img {
+  outline: 2px solid #f00;
+}
+```
+
+```html
+<label>
+  <input type="radio" name="test" value="small" checked>
+  <img src="http://placehold.it/40x60/0bf/fff&text=A">
+</label>
+
+<label>
+  <input type="radio" name="test" value="big">
+  <img src="http://placehold.it/40x60/b0f/fff&text=B">
+</label>
+```
+# Week 6
+## Recursion
+In Javascript, there is a thing called recursion. They occur in (for example) recursive functions, which means they sort of loop over each other. I've watched [this video](https://www.youtube.com/watch?v=vLhHyGTkjCs) about recusion and it's quite clear now.
+```js
+const factorial = (n) => {
+    if (n == 1) {
+      return 1;
+    } else {
+        return n * factorial(n-1);
+    }
+}
+const answer = factorial(3);
+```
+For example, we pick this code from the video. Good to know beforehand: a factorial number 3 means 3*2*1=6. To demonstrate this we got the code above. The 3 will go through the function and come out as 2, because 2 == 1 comes out as false. Now it will go through again as 2 and again comes out as false, so it becomes one. The one makes true for the first time so it will return one. The fact that the function is used multiple times but does have a stop in the end is called recursion.
+
+## Execution context
+Execution context is a concept in javascript that's about the enviroment space you're working in. When you're working in javascript, you can say it runs a command like
+```js
+let window = new window();
+
+console.log(window); //these commands both give the same output
+console.log(this);
+```
+We call this the global scope. The global scope can be divided in 3 'call stacks'. The This binding, variable environment and lexical environment. The lexical enviroment consists of 3 enviroments.
+
+1. {this here}Block scope
+2. Global scope <script>this here</script>
+3. Function scope: function test() {this here}
+
+Variable environment is a place where you create your variable. However the This keyword keyword can be refering to different execution contexts in different scopes. It's not always refering to the scope it is in.
+
+The global scope is the first layer in javascript. The next layer is called the function scope.The function scope also has 3 call stacks which are the same exept for the this keyword. If the function looks like this code this equals the scope the function is in, so window/global scope.
+```js
+<script>
+      function Fa() {this.x = 1}
+      Fa();
+      window.x; //1
+</script>
+```
