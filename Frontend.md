@@ -1,5 +1,5 @@
 | Week | Contents |
-|---|
+| --- |
 | Week 1 | Progressive Enhancement, Job stories, Breakdowns & Articles |
 | Week 2 | Best practises & Codeplan |
 | Week 3 | Articles & Animation register/login page |
