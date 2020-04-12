@@ -1,10 +1,9 @@
-| Week 1 |
-|---|
-| Week 2 |
-| Week 3 |
-| Week 4 |
-| Week 5 |
-| Week 6 |
+Week 1 | Progressive Enhancement, Job stories, Breakdowns & Articles
+Week 2 | Best practises & Codeplan
+Week 3 | Articles & Animation register/login page
+Week 4 | Hoisting, Higher-order functions & Closures
+Week 5 | Custom radio buttons
+Week 6 | Recursion, Execution context, Custom css properties & Tab icon
 
 # Week 1
 
