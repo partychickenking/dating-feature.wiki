@@ -119,9 +119,65 @@ On the left you can see my design without css. Progressive enhancement means eve
 ![js](https://user-images.githubusercontent.com/55750126/75244257-c4cd7c00-57cb-11ea-9e3b-6d4e6f9d4b7d.jpg)
 When I add Javascript, a progress bar appears. I do this so the user knows how far he is in the progress. Javascript also makes it possible to sign up or create an account.
 # Week 3
+## eloquent Javascript Chapter 15
+Some programs work with direct user input, such as mouse and keyboard actions. It comes in real time, and the program is expected to respond to it as it happens. To be able to react to keypresses, you would have to constantly read the key’s state so that you’d catch it before it’s released again.
+
+A solution to this would be putting the keypress in a queue. A program can then check for new events and react. 
+
+An even better solution would be to actively notify our code when an event occurs.
+```html
+<p>Click this document to activate the handler.</p>
+<script>
+  window.addEventListener("click", () => {
+    console.log("You knocked?");
+  });
+</script>
+```
+When a key on the keyboard is pressed, your browser fires a "keydown" event. When it is released, you get a "keyup" event.
+```html
+<p>This page turns violet when you hold the V key.</p>
+<script>
+  window.addEventListener("keydown", event => {
+    if (event.key == "v") {
+      document.body.style.background = "violet";
+    }
+  });
+  window.addEventListener("keyup", event => {
+    if (event.key == "v") {
+      document.body.style.background = "";
+    }
+  });
+</script>
+```
+Scrolling can be detected with the "scroll" event, and focus changes can be detected with the "focus" and "blur" events. When the document finishes loading, a "load" event fires on the window.
+```html
+<p>Name: <input type="text" data-help="Your full name"></p>
+<p>Age: <input type="text" data-help="Your age in years"></p>
+<p id="help"></p>
+
+<script>
+  let help = document.querySelector("#help");
+  let fields = document.querySelectorAll("input");
+  for (let field of Array.from(fields)) {
+    field.addEventListener("focus", event => {
+      let text = event.target.getAttribute("data-help");
+      help.textContent = text;
+    });
+    field.addEventListener("blur", event => {
+      help.textContent = "";
+    });
+  }
+</script>
+```
+[Bron](https://eloquentjavascript.net/15_event.html)
+## eloquent Javascript Chapter 18
+[Bron](https://eloquentjavascript.net/18_http.html)
 # Week 4
+Prototypes in JavaScript
+Hoisting
+Higher Order Functions
+Closures
 # Week 5
+
 # Week 6
-Execution context, hoisting, scopes, closures, recursion, prototyping, higher order functions
-https://css-tricks.com/javascript-scope-closures/ CLOSURES
-https://www.youtube.com/watch?v=hS_WqkyUah8 PROTOTYPING
+
