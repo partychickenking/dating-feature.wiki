@@ -7,6 +7,7 @@
 | [Week 4](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-4) | Hoisting, Higher-order functions, Prototyping & Closures |
 | [Week 5](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-5) | Custom radio buttons |
 | [Week 6](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-6) | Recursion, Execution context, Custom css properties & Tab icon |
+| Week 7 | Sliding form |
 
 # Week 1
 
@@ -419,3 +420,7 @@ Since im already learning a lot of new things, I was also wondering how to imple
     <title>Cherish</title>
 </head>
 ```
+
+# Week 7
+## Sliding form
+For the register/login page, I wanted to challenge myself and not go for the basic option. I wanted to try some css effects and also a bit of Javascript. I used [this video](https://www.youtube.com/watch?v=mUdo6w87rh4) to help create an awesome desktop version.
