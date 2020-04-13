@@ -2,7 +2,7 @@
 | Week | Contents |
 | --- | --- |
 | [Week 1](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-1) | Progressive Enhancement, Job stories, Breakdowns & Articles |
-| [Week 2](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-2) | Best practises & Codeplan |
+| [Week 2](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-2) | Best practises, Workload & Codeplan |
 | [Week 3](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-3) | Articles & Animation register/login page |
 | [Week 4](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-4) | Hoisting, Higher-order functions & Closures |
 | [Week 5](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-5) | Custom radio buttons |
@@ -125,6 +125,12 @@ Given a string, createTextNode gives us a text node that we can insert into the 
 * A function should only have one thing to do, this concept is called pure functions.
 * Call every function in the begin of the file, so other people can immediatly see what functions are being used.
 * Use camelCase to name certain things. Also, you can seperate multiple Javascript files (by using required) so the file becomes more readable.
+
+## Workload
+
+| Html | Css | Javascript | wiki |
+| --- |
+| 16 hours | 16 hours | 60 hours | 8 hours |
 ## Codeplan
 
 ![csshtml](https://user-images.githubusercontent.com/55750126/75244255-c434e580-57cb-11ea-9734-81d9214fc8de.jpg)
