@@ -7,7 +7,7 @@
 | [Week 4](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-4) | Hoisting, Higher-order functions, Prototyping & Closures |
 | [Week 5](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-5) | Custom radio buttons |
 | [Week 6](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-6) | Recursion, Execution context, Custom css properties & Tab icon |
-| Week 7 | Sliding form |
+| [Week 7](https://github.com/partychickenking/dating-feature/wiki/Frontend#week-7) | Sliding form |
 
 # Week 1
 
