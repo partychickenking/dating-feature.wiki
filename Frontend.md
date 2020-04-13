@@ -129,7 +129,7 @@ Given a string, createTextNode gives us a text node that we can insert into the 
 ## Workload
 
 | Html | Css | Javascript | wiki |
-| --- |
+| --- | --- | --- | --- |
 | 16 hours | 16 hours | 60 hours | 8 hours |
 ## Codeplan
 
