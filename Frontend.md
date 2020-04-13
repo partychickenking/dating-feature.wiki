@@ -248,6 +248,7 @@ For the register/login page I wanted to create a animation I have seen before an
 This is a code snippet for the animation. In the video they use translateX to animate the bottom line. I changed this to width, because this made more sense to me, but also because i watched [this video](https://www.youtube.com/watch?v=N5EW4HnF6FU) about animations.
 
 # Week 4
+## Prototyping
 Prototypes are methods given with objects. Every function has a prototype property added to it when it's created, this is an object where methods are attached in the object. Prototypes can be found in the console when you call out an object, open it's properties and see a folder called __proto__. This is where the methods are stored. Methods can also be added to the prototypes.
 ```js
 function Person(first, last, age, eyecolor) {
